@@ -1,0 +1,209 @@
+const int RCLK = 2;
+const int SER = 3;
+const int SRCLK = 4;
+int num = 5;
+int cnt = 0;
+int currBS = 0;
+int prevBS = 0;
+
+void output(int cnt)
+{
+  if (cnt == 0)
+  {
+    digitalWrite(2, LOW);   //RCLK high
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);   //segment not used
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);   //segment g
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);  //segment f
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);  //segment e
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);  //segment d
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);  //segment c
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);  //segment b
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);  //segment a
+
+    digitalWrite(2, HIGH);  //RCLK low
+  }
+
+
+  // ===== 1 =====
+  if (cnt == 1)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+
+
+  // ===== 2 =====
+  if (cnt == 2)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+
+
+  // ===== 3 =====
+  if (cnt == 3)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+
+  // ===== 4 =====
+  if (cnt == 4)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+
+
+  // ===== 5 =====
+  if (cnt == 5)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+
+
+  // ===== 6 =====
+  if (cnt == 6)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+
+
+  // ===== 7 =====
+  if (cnt == 7)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+  // ===== 8 =====
+  if (cnt == 8)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+  // ===== 9 =====
+  if (cnt == 9)
+  {
+    digitalWrite(2, LOW);
+
+    digitalWrite(4, LOW); digitalWrite(3, LOW); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH); digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, LOW);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+    digitalWrite(4, LOW); digitalWrite(3, HIGH);  digitalWrite(4, HIGH);
+
+    digitalWrite(2, HIGH);
+  }
+}
+
+void setup()
+{
+  pinMode(2, OUTPUT);
+  pinMode(5, INPUT);
+  pinMode(3, OUTPUT);
+  pinMode(4, OUTPUT);
+}
+void loop()
+{
+  currBS = digitalRead(num);
+  delay(25);
+  if (currBS != prevBS)
+  {
+    if (currBS == 1)
+    {
+      cnt++;  //increment counter based on button press
+      if (cnt > 9)
+      {
+        cnt = 0; // loops back around to restart
+      }
+      output(cnt);
+    }
+    prevBS = currBS;
+  }
+}
